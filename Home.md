@@ -16,7 +16,7 @@ Welcome to the study wiki!
 * 용어1
 * 용어2
   *용어2-1
-# 문서링
+# 문서링크
 [test](https://github.com/rttteees/study)
 [미생성 문서1](https://github.com/rttteees/study/wiki/미생성)
 [[미생성 문서2]]
